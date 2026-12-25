@@ -1,0 +1,635 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    padding: 30px 30px;
+    font-family: sans-serif;
+}
+main{
+    height: 100%;
+    width: 100%;
+    overflow: auto;
+}
+#div1{
+    height: 40px;
+    width: 100%;
+    background-color: rgba(40, 112, 90, 0.948);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+
+}
+#div1 h3{
+    padding-left: 40%;
+    gap: 0;
+    font-size: 15px;
+    font-weight: 100;
+}
+#div1 h4{
+    gap: 0;
+    padding-right: 32%;
+    font-size: 15px;
+    font-weight: 100;
+}
+#div1 h5{
+    padding-right: 15px;
+}
+nav{
+    height: 90px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(2, 48, 32);
+   
+}
+span{
+    color: white;
+}
+#nav-part1{
+    padding-left: 3%;
+    
+}
+#nav-part1 h2{
+    font-size: 35px;
+    font-weight: 500;
+}
+#nav-part2{
+    display: flex;
+    gap: 45px;
+    padding-right: 30%;
+   
+}
+#nav-part2{
+    font-size: 18px;
+}
+#nav-part3{
+    display: flex;
+    gap: 20px;
+    padding-right: 5%;   
+}
+#nav-part3 button{
+    padding: 10px;
+    border-radius: 30px;
+    background-color: rgba(40, 112, 90, 0.948);
+    color:white;
+    padding-left: 10px;
+    border: none;
+}
+#nav-part3 button:hover{
+    background-color: white;
+    color:rgba(40, 112, 90, 0.948) ;
+}
+#nav-part3 h4{
+    padding-top: 8px;
+}
+#div2{
+    height: 100%;
+    width: 95%;
+    margin-top: 10px;
+    gap: 10px;
+    display: flex;
+
+}
+#box1{
+    height: 100%;
+    width: 50%;
+    text-align: left;
+    padding: 60px 50px;  
+     
+}
+#box1 h5{
+    font-size: 15px;
+    font-weight: 100;
+    padding-bottom: 10px;
+}
+#box1 h1{
+    font-size:80px;
+}
+#box1 p{
+    padding-top: 8px;
+    padding-bottom: 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+#box1-1{
+    height:15%;
+    width: 100%;
+    align-items: end;
+    padding: 10px 20px;
+    
+}
+#box1-1 button{
+    padding: 12px 7px;
+    border-radius: 30px;
+    font-size: 15px;
+    background-color:rgba(40, 112, 90, 0.948);
+    color: white;
+    border: none;
+    gap: 2px;
+
+}
+#mon{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+    color: black;
+}
+#box2{
+    height: 95%;
+    width: 50%;
+    gap: 5px 5px; 
+}
+#up{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    
+}
+#up-1{
+    height: 100%;
+    width: 50%;
+    background-image: url(./WhatsApp\ Image\ 2026-04-10\ at\ 1.12.32\ PM\ \(1\).jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+#up-2{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://w7.pngwing.com/pngs/519/1004/png-transparent-digital-marketing-advertising-business-search-engine-optimization-marketing-web-design-content-marketing-text.png);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+#down{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    
+}
+#down-1{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230620/pngtree-tech-infused-financial-markets-futuristic-cryptocurrency-chart-in-3d-stock-illustration-image_3649923.jpg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+#down-2{
+    height: 100%;
+    width: 50%;
+    background-image: url(./WhatsApp\ Image\ 2026-04-10\ at\ 1.12.32\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+#bottom-1{
+    height: 170px;
+    width: 100%;
+    padding:5px 5px;
+    display: flex;
+    gap: 20px;
+    animation-name: anime;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    animation-fill-mode:backwards;
+    animation-iteration-count: infinite ;
+
+
+}
+@keyframes anime {
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(100%);
+    }
+    
+}
+#bottom1{
+    height: 100%;
+    width: 25%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHfGGA0jraRfNbQ4NaOrei63HmkcPOpgHH0g&s);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    
+}
+#bottom2{
+    height: 100%;
+    width: 25%;
+    background-image: url(https://download.logo.wine/logo/HubSpot/HubSpot-Logo.wine.png);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+
+}
+#bottom3{
+    height: 100%;
+    width: 25%;
+    background-image: url(https://1000logos.net/wp-content/uploads/2024/07/OpenAI-Logo-2017.png);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+}
+#bottom4{
+    height: 100%;
+    width: 25%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyoupPKG1Y6chYGYH37GlBmzcne6WyHbDg2g&s);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+}
+#bottom-2{
+    height: 340px;
+    width: 100%;
+    text-align: center;
+    padding: 50px;
+}
+#bottom-2 h6{
+    font-size: 16px;
+    padding-bottom: 10px;
+}
+#bottom-2 h1{
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+#bottom-2 p{
+    font-size: 20px;
+    font-weight: 100;
+    padding-top: 12px;
+}
+#bottom-3{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    padding: 10px 20px;
+    gap: 20px;
+}
+#bot-1{
+    height: 90%;
+    width: 30%;
+    background-image: url(./WhatsApp\ Image\ 2026-04-10\ at\ 5.01.23\ PM.jpeg);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    margin-top: 30px;
+}
+#bot-2{
+    height: 90%;
+    width: 70%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuo_hN3FCwZ81KGWsbNkWiS2PUrWwt3Jsv6w&s);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    margin-top: 30px;    
+    border-bottom-left-radius: 120px;
+}
+#center{
+    height: 200px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+}
+#center1{
+    height: 100%;
+    width: 60%;
+    text-align: left;
+
+}
+#center1 h6{
+    font-size: 18px;
+    padding: 12px 25px;
+}
+#center1 h2{
+    font-size: 60px;
+    padding-left: 25px;   
+}
+#center2{
+    height: 100%;
+    width: 40%;
+}
+#center2 p{
+    font-size: 20px;
+    padding: 80px 30px;
+}
+#templet{
+    height:90%;
+    width: 100%;
+    display: flex;
+    position: relative;
+    gap: 20px;
+}
+#templet1{
+    height: 80%;
+    width: 30%; 
+    border: 1px solid black;    
+}
+#templet1-1{
+    height: 150px;
+    width: 180px;
+    background-image: url(./venn-diagram-template-with-4-overlapped-circles-vector-45942424.jpg);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;  
+}
+#templet1-2{
+    height: 463px;
+    width: 100%;
+    text-align: left;
+    padding: 50px 50px;
+}
+#templet1-2 h3{
+    font-size:27px;
+    font-weight: 300;
+    padding-bottom: 10px;
+}
+#templet1-2 p{
+    font-size: 18px;
+    font-weight: 200;
+    padding-bottom: 60px;
+}
+#templet1-2 button{
+    padding: 13px 14px;
+    border-radius: 50%;
+    border: none;
+}
+#templet2{
+    height: 80%;
+    width: 30%;
+    border: 1px solid black;  
+}
+#templet2-1{
+    height: 150px;
+    width: 180px;
+    background-image: url(./WhatsApp\ Image\ 2026-04-10\ at\ 11.00.41\ PM.jpeg);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+}
+#templet2-2{
+    height: 463px;
+    width: 100%;
+    text-align: left;
+    padding: 50px 50px;
+}
+#templet2-2 h3{
+    font-size:27px;
+    font-weight: 300;
+    padding-bottom: 10px;
+}
+#templet2-2 p{
+    font-size: 18px;
+    font-weight: 200;
+    padding-bottom: 60px;
+}
+#templet2-2 button{
+    padding: 13px 14px;
+    border-radius: 50%;
+    border: none;
+}
+#templet3{
+    height: 80%;
+    width: 40%;
+    background-color: rgba(163, 202, 85, 0.572);
+    border-top-right-radius:130px;
+    border: 1px solid black;  
+}
+#templet3-1{
+    height: 150px;
+    width: 180px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2KZTdK12vcj-oAiMedxg4SpLiJGYonxWhg&s);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    
+}
+#templet3-2{
+    height: 463px;
+    width: 100%;
+    text-align: left;
+    padding: 50px 50px;
+}
+#templet3-2 h3{
+    font-size:27px;
+    font-weight: 300;
+    padding-bottom: 10px;
+}
+#templet3-2 p{
+    font-size: 18px;
+    font-weight: 200;
+    padding-bottom: 60px;
+}
+#templet3-2 button{
+    padding: 13px 14px;
+    border-radius: 50%;
+    border: none;
+    background-color:rgba(40, 112, 90, 0.948);
+    color: white;
+}
+#adver{
+    height: 400px;
+    width: 100%;
+    background-image: url(./Screenshot\ 2026-04-10\ 230803.png);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+}
+#faq{
+    height: 700px;
+    width: 100%;
+    margin-top: 10px;
+    overflow-y: auto;
+    display: flex;
+    
+}
+#faq1{
+    height: 100%;
+    width: 40%;
+    padding: 80px 50px;   
+}
+#faq1 h4{
+    font-size: 20px;
+    font-weight: 200;
+    color:rgb(28, 94, 74) ;
+    padding-bottom: 20px;
+}
+#faq1 h1{
+    font-size: 50px;
+    font-weight: 600;
+    font-family:sans-serif;
+}
+#faq2{
+    height: 100%;
+    width: 52%;  
+    padding-top: 10px;
+    font-family:sans-serif;
+    font-weight: 600;   
+}
+#faq2-1{
+    height: 120px;
+    width: 100%;  
+    margin-bottom: 10px; 
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+#faq2-2{
+    height: 150px;
+    width: 100%;
+    margin-bottom: 10px;   
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:14px 10px;
+
+}
+#faa2{
+    height: 100%;
+    width: 90%;
+}
+#faa2 h2{
+    padding-bottom: 10px;
+}
+#faa3{
+    height: 100%;
+    width: 10%;
+    padding: 40px;
+    padding-left: 80px;
+    
+}
+#faq2-3{
+    height: 120px;
+    width: 100%;  
+    margin-bottom: 10px; 
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+#faq2-4{
+    height: 120px;
+    width: 100%;   
+    margin-bottom: 10px; 
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+#faq2-5{
+    height: 120px;
+    width: 100%;  
+    margin-bottom: 10px; 
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+} 
+#adv2{
+    height: 500px;
+    width: 90%;
+    margin:80px 50px;
+    background-image: url(./Screenshot\ 2026-04-11\ 132412.png);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+#jumbo{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.291);
+}
+#container1{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    gap: 70px;
+    padding: 80px ;
+    line-height: 40px;
+    padding-top: 140px;
+}
+#container1 h3{
+    font-size: 24px;
+    font-weight: 300;
+}
+#container1 li{
+    font-size: 16px;
+    font-weight: 300;
+
+}
+ul{
+    list-style: none;
+}
+
+#container2{
+    height: 100%;
+    width: 40%;
+}
+#continer2-1{
+    height: 300px;
+    width: 100%;
+    font-size: 60px;
+    text-align: center;
+    padding-top: 90px;
+    padding-right:80px ;
+    color:rgba(40, 112, 90, 0.948) ;
+}
+#continer2-2{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+#continer2-3{
+    height: 100px;
+    width: 100%;
+    gap: 5px;
+    display: flex;
+    gap: 20px;
+    padding: 40px 270px;
+}
+#lice{
+    height: 100px;
+    width: 100%;
+    display: flex;
+}
+#lice1{
+    height:100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-left: 18pt;
+}
+#lice2{
+    height:100%;
+    width: 50%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: right;
+    padding-right: 18px;
+}
